@@ -3,7 +3,7 @@ Welcome to the leetcode wiki!
 # Array
 
 # String
-* [#564 Find the Closest Palindrome (hard)](https://github.com/tsiangsun/leetcode/blob/master/564_Find_the_Closest_Palindrome.ipynb)
+* [#564 Find the Closest Palindrome (hard)](leetcode/206_Reverse_Linked_List.ipynb)
 
 # Hash Table
 
